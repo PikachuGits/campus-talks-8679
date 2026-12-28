@@ -1,0 +1,95 @@
+Node v22.22.3 darwin arm64
+> npm --version
+10.9.8
+exit 0 通过
+> npm run audit:files
+
+> campus-talks@1.0.0 audit:files
+> node ./rubric/audit.mjs
+
+AUDIT PASS 105 files, 48 captures, 2 complete runs, 6 fault runs
+exit 0 通过
+> npm ci
+
+added 2 packages in 209ms
+exit 0 通过
+> npx playwright install chromium
+exit 0 通过
+> npm run build
+
+> campus-talks@1.0.0 build
+> node reference/tools/build.mjs
+
+生成 dist/index.html 和 reference/dist/index.html，内嵌 8 个选项和 SVG
+exit 0 通过
+> npm test
+
+> campus-talks@1.0.0 test
+> node ./rubric/test.mjs all && npm run audit:files
+
+reports/all-5gqbRU
+Chromium 160.0.8195.19
+normal 1280 T1–T8 全部相符
+stale 1280 T4 answer 期望 1场 实测 4场
+key 1280 T4 selected 期望 [46] 实测 [30]
+reset 1280 T8 history 期望 ["15 分钟 · 4场"] 实测 ["15 分钟 · 4场","15 分钟 · 4场"]
+normal 390 T1–T8 全部相符
+stale 390 T4 answer 期望 1场 实测 4场
+key 390 T4 selected 期望 [46] 实测 [30]
+reset 390 T8 history 期望 ["15 分钟 · 4场"] 实测 ["15 分钟 · 4场","15 分钟 · 4场"]
+PASS all 8 runs 57 extra checks
+
+> campus-talks@1.0.0 audit:files
+> node ./rubric/audit.mjs
+
+AUDIT PASS 105 files, 48 captures, 2 complete runs, 6 fault runs
+exit 0 通过
+> npm run replay
+
+> campus-talks@1.0.0 replay
+> node ./rubric/test.mjs replay
+
+reports/replay-8kwJCx
+Chromium 160.0.8195.19
+normal 1280 T1–T8 全部相符
+normal 390 T1–T8 全部相符
+PASS replay 2 runs 3 extra checks
+exit 0 通过
+> npm run fault
+
+> campus-talks@1.0.0 fault
+> node ./rubric/test.mjs stale
+
+reports/stale-6oFeLS
+Chromium 160.0.8195.19
+stale 1280 T4 answer 期望 1场 实测 4场
+stale 390 T4 answer 期望 1场 实测 4场
+exit 1 预期拒绝
+> npm run fault:key
+
+> campus-talks@1.0.0 fault:key
+> node ./rubric/test.mjs key
+
+reports/key-oRlak3
+Chromium 160.0.8195.19
+key 1280 T4 selected 期望 [46] 实测 [30]
+key 390 T4 selected 期望 [46] 实测 [30]
+exit 1 预期拒绝
+> npm run fault:reset
+
+> campus-talks@1.0.0 fault:reset
+> node ./rubric/test.mjs reset
+
+reports/reset-5k2rTb
+Chromium 160.0.8195.19
+reset 1280 T8 history 期望 ["15 分钟 · 4场"] 实测 ["15 分钟 · 4场","15 分钟 · 4场"]
+reset 390 T8 history 期望 ["15 分钟 · 4场"] 实测 ["15 分钟 · 4场","15 分钟 · 4场"]
+exit 1 预期拒绝
+> npm run audit:files
+
+> campus-talks@1.0.0 audit:files
+> node ./rubric/audit.mjs
+
+缺失 rubric/evidence/normal/390/T2.jpg
+exit 1 预期拒绝
+VERIFY PASS

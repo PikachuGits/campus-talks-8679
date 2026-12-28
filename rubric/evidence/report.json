@@ -1,0 +1,483 @@
+{
+  "mode": "all",
+  "version": "160.0.8195.19",
+  "traces": [
+    {
+      "kind": "normal",
+      "width": 1280,
+      "steps": 8,
+      "first": null
+    },
+    {
+      "kind": "stale",
+      "width": 1280,
+      "steps": 4,
+      "first": {
+        "step": "T4",
+        "field": "answer",
+        "expected": "1场",
+        "actual": "4场"
+      }
+    },
+    {
+      "kind": "key",
+      "width": 1280,
+      "steps": 4,
+      "first": {
+        "step": "T4",
+        "field": "selected",
+        "expected": [
+          46
+        ],
+        "actual": [
+          30
+        ]
+      }
+    },
+    {
+      "kind": "reset",
+      "width": 1280,
+      "steps": 8,
+      "first": {
+        "step": "T8",
+        "field": "history",
+        "expected": [
+          "15 分钟 · 4场"
+        ],
+        "actual": [
+          "15 分钟 · 4场",
+          "15 分钟 · 4场"
+        ]
+      }
+    },
+    {
+      "kind": "normal",
+      "width": 390,
+      "steps": 8,
+      "first": null
+    },
+    {
+      "kind": "stale",
+      "width": 390,
+      "steps": 4,
+      "first": {
+        "step": "T4",
+        "field": "answer",
+        "expected": "1场",
+        "actual": "4场"
+      }
+    },
+    {
+      "kind": "key",
+      "width": 390,
+      "steps": 4,
+      "first": {
+        "step": "T4",
+        "field": "selected",
+        "expected": [
+          46
+        ],
+        "actual": [
+          30
+        ]
+      }
+    },
+    {
+      "kind": "reset",
+      "width": 390,
+      "steps": 8,
+      "first": {
+        "step": "T8",
+        "field": "history",
+        "expected": [
+          "15 分钟 · 4场"
+        ],
+        "actual": [
+          "15 分钟 · 4场",
+          "15 分钟 · 4场"
+        ]
+      }
+    }
+  ],
+  "checks": [
+    {
+      "field": "步骤齐全 1280",
+      "actual": 8,
+      "expected": 8,
+      "match": true
+    },
+    {
+      "field": "1280 额外选项 5",
+      "actual": "5场",
+      "expected": "5场",
+      "match": true
+    },
+    {
+      "field": "1280 额外选项 10",
+      "actual": "5场",
+      "expected": "5场",
+      "match": true
+    },
+    {
+      "field": "1280 额外选项 45",
+      "actual": "2场",
+      "expected": "2场",
+      "match": true
+    },
+    {
+      "field": "1280 额外选项 60",
+      "actual": "1场",
+      "expected": "1场",
+      "match": true
+    },
+    {
+      "field": "1280 额外选项 61",
+      "actual": "0场",
+      "expected": "0场",
+      "match": true
+    },
+    {
+      "field": "零场次",
+      "actual": "已错过全部宣讲",
+      "expected": "已错过全部宣讲",
+      "match": true
+    },
+    {
+      "field": "跨小时到达",
+      "actual": "15:01",
+      "expected": "15:01",
+      "match": true
+    },
+    {
+      "field": "无下一场",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "field": "准时的下一场",
+      "actual": "零帆科技",
+      "expected": "零帆科技",
+      "match": true
+    },
+    {
+      "field": "进场指引",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "field": "不增加记录",
+      "actual": 7,
+      "expected": 7,
+      "match": true
+    },
+    {
+      "field": "迟到一分标记",
+      "actual": "迟到 1 分钟",
+      "expected": "迟到 1 分钟",
+      "match": true
+    },
+    {
+      "field": "复位收起详情",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "field": "stale 首偏差 1280",
+      "actual": [
+        "T4",
+        "answer"
+      ],
+      "expected": [
+        "T4",
+        "answer"
+      ],
+      "match": true
+    },
+    {
+      "field": "旧值 1280",
+      "actual": "4场",
+      "expected": "4场",
+      "match": true
+    },
+    {
+      "field": "应得 1280",
+      "actual": "1场",
+      "expected": "1场",
+      "match": true
+    },
+    {
+      "field": "key 首偏差 1280",
+      "actual": [
+        "T4",
+        "selected"
+      ],
+      "expected": [
+        "T4",
+        "selected"
+      ],
+      "match": true
+    },
+    {
+      "field": "reset 首偏差 1280",
+      "actual": [
+        "T8",
+        "history"
+      ],
+      "expected": [
+        "T8",
+        "history"
+      ],
+      "match": true
+    },
+    {
+      "field": "步骤齐全 390",
+      "actual": 8,
+      "expected": 8,
+      "match": true
+    },
+    {
+      "field": "390 额外选项 5",
+      "actual": "5场",
+      "expected": "5场",
+      "match": true
+    },
+    {
+      "field": "390 额外选项 10",
+      "actual": "5场",
+      "expected": "5场",
+      "match": true
+    },
+    {
+      "field": "390 额外选项 45",
+      "actual": "2场",
+      "expected": "2场",
+      "match": true
+    },
+    {
+      "field": "390 额外选项 60",
+      "actual": "1场",
+      "expected": "1场",
+      "match": true
+    },
+    {
+      "field": "390 额外选项 61",
+      "actual": "0场",
+      "expected": "0场",
+      "match": true
+    },
+    {
+      "field": "零场次",
+      "actual": "已错过全部宣讲",
+      "expected": "已错过全部宣讲",
+      "match": true
+    },
+    {
+      "field": "跨小时到达",
+      "actual": "15:01",
+      "expected": "15:01",
+      "match": true
+    },
+    {
+      "field": "无下一场",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "field": "准时的下一场",
+      "actual": "零帆科技",
+      "expected": "零帆科技",
+      "match": true
+    },
+    {
+      "field": "进场指引",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "field": "不增加记录",
+      "actual": 7,
+      "expected": 7,
+      "match": true
+    },
+    {
+      "field": "迟到一分标记",
+      "actual": "迟到 1 分钟",
+      "expected": "迟到 1 分钟",
+      "match": true
+    },
+    {
+      "field": "复位收起详情",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "field": "stale 首偏差 390",
+      "actual": [
+        "T4",
+        "answer"
+      ],
+      "expected": [
+        "T4",
+        "answer"
+      ],
+      "match": true
+    },
+    {
+      "field": "旧值 390",
+      "actual": "4场",
+      "expected": "4场",
+      "match": true
+    },
+    {
+      "field": "应得 390",
+      "actual": "1场",
+      "expected": "1场",
+      "match": true
+    },
+    {
+      "field": "key 首偏差 390",
+      "actual": [
+        "T4",
+        "selected"
+      ],
+      "expected": [
+        "T4",
+        "selected"
+      ],
+      "match": true
+    },
+    {
+      "field": "reset 首偏差 390",
+      "actual": [
+        "T8",
+        "history"
+      ],
+      "expected": [
+        "T8",
+        "history"
+      ],
+      "match": true
+    },
+    {
+      "field": "基线构建",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "field": "基线 30 / 1280",
+      "actual": "3场",
+      "expected": "3场",
+      "match": true
+    },
+    {
+      "field": "基线 30 / 390",
+      "actual": "3场",
+      "expected": "3场",
+      "match": true
+    },
+    {
+      "field": "替换构建",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "field": "替换 61 / 1280",
+      "actual": "0场",
+      "expected": "0场",
+      "match": true
+    },
+    {
+      "field": "替换 61 / 390",
+      "actual": "0场",
+      "expected": "0场",
+      "match": true
+    },
+    {
+      "field": "复原构建",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "field": "复原 30 / 1280",
+      "actual": "3场",
+      "expected": "3场",
+      "match": true
+    },
+    {
+      "field": "复原 30 / 390",
+      "actual": "3场",
+      "expected": "3场",
+      "match": true
+    },
+    {
+      "field": "缺列退出码",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "field": "缺列诊断",
+      "actual": "原始第 2 行 · 缺少 arrivalMinutes",
+      "expected": "原始第 2 行 · 缺少 arrivalMinutes",
+      "match": true
+    },
+    {
+      "field": "缺列不留旧产物",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "field": "重复退出码",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "field": "重复诊断",
+      "actual": "原始第 3 行 · 编号重复",
+      "expected": "原始第 3 行 · 编号重复",
+      "match": true
+    },
+    {
+      "field": "重复不留旧产物",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "field": "取值超限退出码",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "field": "取值超限诊断",
+      "actual": "原始第 1 行 · arrivalMinutes 越界",
+      "expected": "原始第 1 行 · arrivalMinutes 越界",
+      "match": true
+    },
+    {
+      "field": "取值超限不留旧产物",
+      "actual": false,
+      "expected": false,
+      "match": true
+    },
+    {
+      "field": "页面及请求异常",
+      "actual": [],
+      "expected": [],
+      "match": true
+    }
+  ],
+  "exit": 0
+}

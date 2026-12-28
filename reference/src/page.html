@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f5fc">
+<title>校招宣讲日程 · 启程就业中心</title>
+<style>
+@@css@@
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M3 23L21 5M3 5H21V23M14 28L29 13V28Z" stroke="#d7fa74" stroke-width="4"/></svg>启程就业中心</div>
+   <span>校园招聘　/　秋季场</span>
+  </div>
+  <div class="poster"><div><p>CAREER DAY　/　2026</p><h1>校招宣讲日程</h1><b>10 月 21 日　周三　<span>·</span>　东区校园</b></div>@@art@@</div>
+ </div>
+</header>
+<main class="wrap columns">
+ <div class="panel">
+  <section class="plan">
+    <div class="filters"><h2>到场要多久？</h2><button id="reset" type="button"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 3v5h5M3.5 7.5a7 7 0 1 1 1 6"/></svg> 重置</button></div>
+    <p>选择用时（分钟），含步行和入场</p>
+    <div id="options" role="group" aria-label="到场总用时（分钟）"></div>
+    <div class="eta"><div>现在出发<b>14:00</b></div>
+     <svg width="56" height="18" viewBox="0 0 56 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-dasharray="3 3" d="M0 9H40"/><path d="M39 9H54L47 3M54 9L47 15"/></svg>
+     <div>预计到达<b id="arrival"></b></div></div>
+    <div class="feedback" role="status"><div>可赶上场次<strong id="result"></strong></div><b id="state"></b></div>
+   </section>
+   <p class="tip">准点可入场。各场独立估算，不含场间转移。</p>
+ </div>
+ <section class="events">
+  <div class="timeline-title"><h2>宣讲时间线</h2><span>共 5 场　·　展开查看进场指引</span></div>
+  <div id="timeline"></div>
+ </section>
+ <section class="history"><h2>筛选记录</h2><ol id="history"></ol></section>
+</main>
+
+<script id="inputs" type="application/json">@@data@@</script>
+<script>
+@@app@@
+</script>
+</body>
+</html>

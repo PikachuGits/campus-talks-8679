@@ -1,0 +1,42 @@
+[
+  {
+    "id": "C01",
+    "arrivalMinutes": 5,
+    "initial": false
+  },
+  {
+    "id": "C02",
+    "arrivalMinutes": 10,
+    "initial": false
+  },
+  {
+    "id": "C03",
+    "arrivalMinutes": 15,
+    "initial": true
+  },
+  {
+    "id": "C04",
+    "arrivalMinutes": 30,
+    "initial": false
+  },
+  {
+    "id": "C05",
+    "arrivalMinutes": 45,
+    "initial": false
+  },
+  {
+    "id": "C06",
+    "arrivalMinutes": 46,
+    "initial": false
+  },
+  {
+    "id": "C07",
+    "arrivalMinutes": 60,
+    "initial": false
+  },
+  {
+    "id": "C08",
+    "arrivalMinutes": 61,
+    "initial": false
+  }
+]
